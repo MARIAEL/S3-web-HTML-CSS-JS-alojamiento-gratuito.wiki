@@ -27,6 +27,8 @@ Y ahora **Access keys**
 
 Copiamos la **Access Key ID** y la **Secret Access Key** y las guardamos en un sitio seguro, pues las vamos a necesitar para conectar Cyberduck con el servicio **S3**.  
 
+![](http://grabilla.com/06503-24cc7c99-41e2-4ed0-8581-1c1f0de3c065.png)
+
 ###3.- Conectar Cyberduck con las credenciales  
 ###4.- Crear index.html con SBT (sublime text) y subirlo a S3  
 ###5.- Crear un bucket y configurarlo como web  
