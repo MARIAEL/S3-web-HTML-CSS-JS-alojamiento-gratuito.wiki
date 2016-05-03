@@ -1,6 +1,18 @@
-1.- Descargar [Cyberduck](https://cyberduck.io/)    
-2.- Crear nuevas credenciales en amazon aws  
-3.- Conectar Cyberduck con las credenciales  
-4.- Crear index.html con SBT (sublime text) y subirlo a S3  
-5.- Crear un bucket y configurarlo como web  
-6.- Previsualizar nuestra mini-web.
+En nuestra cuenta de Amazon AWS podemos utilizar el servicio S3 que es gratuito hasta 5 Gb.  
+No admite base de datos. 
+Sirve para una web estática pues sólo necesita html, css y javascript.  
+Para poder transferir ficheros al servidor vamos a necesitar una herramienta FTP (file transfer protocole).  
+El que vamos a utilizar es Cyberduck (otro podría ser Filezilla).  
+
+Para ello hemos de seguir los siguientes pasos:  
+
+### ## # 1.- Descargar [Cyberduck](https://cyberduck.io/)  
+Elegimos la última versión disponible en la web oficial.
+La descargamos e instalamos.  
+
+![](http://grabilla.com/06503-98e343ea-e1fa-4024-9c02-c3b91b62f04a.png)
+### ## # 2.- Crear nuevas credenciales en amazon aws  
+### ## # 3.- Conectar Cyberduck con las credenciales  
+### ## # 4.- Crear index.html con SBT (sublime text) y subirlo a S3  
+### ## # 5.- Crear un bucket y configurarlo como web  
+### ## # 6.- Previsualizar nuestra mini-web.
