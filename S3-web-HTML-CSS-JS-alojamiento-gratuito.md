@@ -1,4 +1,4 @@
-1.- Descargar CyberDuck  
+1.- Descargar [Cyberduck](https://cyberduck.io/)    
 2.- Crear nuevas credenciales en amazon aws  
 3.- Conectar Cyberduck con las credenciales  
 4.- Crear index.html con SBT (sublime text) y subirlo a S3  
