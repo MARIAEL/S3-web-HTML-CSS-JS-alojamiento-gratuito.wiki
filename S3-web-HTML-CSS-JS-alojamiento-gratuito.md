@@ -52,8 +52,14 @@ ATENCIÓN: Si **no** queremos que nos guarde la contraseña no seleccionar el ca
 
 ###4.- Crear index.html con SBT (Sublime Text) y subirlo a S3  
 
-Creamos un archivo desde Sublime Text y lo guardamos en e escritorio.  
+Creamos un archivo desde Sublime Text y lo guardamos en el escritorio.  
 
-![](http://grabilla.com/06503-5bd00fba-e4ff-4b7a-9fe0-78ca665dd2d2.png)
+![](http://grabilla.com/06503-5bd00fba-e4ff-4b7a-9fe0-78ca665dd2d2.png)  
+
+Seleccionamos la carpeta a la que queremos subir el archivo y click en **subir**  
+
+![](http://grabilla.com/06503-75fdfff6-9bc5-4bc3-96a1-f899c0650f1a.png)  
+
+
 ###5.- Crear un bucket y configurarlo como web  
 ###6.- Previsualizar nuestra mini-web.
