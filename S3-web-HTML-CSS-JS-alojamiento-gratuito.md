@@ -79,6 +79,12 @@ Seleccionamos:
 
 De este modo hemos configurado nuestro bucket como web.  
 
+Ahora podemos entrar en el nuevo bucket y crear las carpetas:  
+
+docs  
+imagenes  
+webs  
+
 
 ###6.- Previsualizar nuestra mini-web.  
 
