@@ -67,5 +67,7 @@ Vamos a S3 (Amazon AWS) para crear un bucket.
 
 ![](http://grabilla.com/06503-a682fd47-2c68-47ec-92f2-7bdfe469156c.png)  
 
+El nombre que le demos ha de ser único (como si se tratara de un dominio).
+
 
 ###6.- Previsualizar nuestra mini-web.
