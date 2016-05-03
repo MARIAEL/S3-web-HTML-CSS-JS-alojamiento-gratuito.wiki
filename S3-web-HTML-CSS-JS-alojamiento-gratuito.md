@@ -62,4 +62,10 @@ Seleccionamos la carpeta a la que queremos subir el archivo y click en **subir**
 
 
 ###5.- Crear un bucket y configurarlo como web  
+
+Vamos a S3 (Amazon AWS) para crear un bucket.  
+
+![](http://grabilla.com/06503-a682fd47-2c68-47ec-92f2-7bdfe469156c.png)  
+
+
 ###6.- Previsualizar nuestra mini-web.
