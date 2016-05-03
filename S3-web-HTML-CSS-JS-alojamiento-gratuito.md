@@ -41,9 +41,9 @@ En el primer campo seleccionamos:
 
 Cumplimentamos los siguientes indicando:  
 
-Nuestro servidor
-Usuario  
-Contraseña  
+Nuestro servidor  
+Usuario   
+Contraseña   
 
 ATENCIÓN: Si **no** queremos que nos guarde la contraseña no seleccionar el campo  
  **Guardar contraseña**  
