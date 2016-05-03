@@ -35,6 +35,10 @@ Abrimos Cyberduck y seleccionamos **Nueva Conexión**
 
 ![](http://grabilla.com/06503-51595196-0ac0-4dff-8300-e8d784e49069.png)  
 
+En el primer campo seleccionamos:  
+
+![](http://grabilla.com/06503-146bc1c9-6b3d-4ea0-8003-6631ae77fb0c.png)  
+
 
 ###4.- Crear index.html con SBT (sublime text) y subirlo a S3  
 ###5.- Crear un bucket y configurarlo como web  
