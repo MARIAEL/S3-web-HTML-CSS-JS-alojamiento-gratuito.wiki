@@ -84,4 +84,7 @@ De este modo hemos configurado nuestro bucket como web.
 
 Para previsualizarlo hemos de ir al bucket y click en la lupa de su izquierda  
 
-![](http://grabilla.com/06503-6524116c-bc02-426f-9ae5-f7ebfa9e6352.png)
+![](http://grabilla.com/06503-6524116c-bc02-426f-9ae5-f7ebfa9e6352.png)  
+
+En **Static Website Hosting** tendremos la url en **Endpoint:**
+
