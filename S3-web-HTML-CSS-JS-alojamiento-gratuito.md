@@ -45,7 +45,8 @@ Nuestro servidor
 Usuario  
 Contraseña  
 
-ATENCIÓN: Si no queremos que nos guarde la contraseña no seleccionar el campo **Guardar contraseña**  
+ATENCIÓN: Si **no** queremos que nos guarde la contraseña no seleccionar el campo  
+ **Guardar contraseña**  
 
 
 
