@@ -7,11 +7,17 @@ El que vamos a utilizar es Cyberduck (otro podría ser Filezilla).
 Para ello hemos de seguir los siguientes pasos:  
 
 ###1.- Descargar [Cyberduck](https://cyberduck.io/)  
-Elegimos la última versión disponible en la web oficial.
+Elegimos la última versión disponible en la web oficial.  
 La descargamos e instalamos.  
 
-![](http://grabilla.com/06503-98e343ea-e1fa-4024-9c02-c3b91b62f04a.png)
-###2.- Crear nuevas credenciales en amazon aws  
+![](http://grabilla.com/06503-98e343ea-e1fa-4024-9c02-c3b91b62f04a.png)  
+
+###2.- Crear nuevas credenciales en Amazon AWS  
+Para ello vamos a la web de [Amazon AWS](https://aws.amazon.com/es/)  
+Entramos en nuestra cuenta y seleccionamos **Credenciales de Seguridad**  
+
+![](http://grabilla.com/06503-3c4399a5-c2d1-4905-883b-34b1b32a022f.png)  
+
 ###3.- Conectar Cyberduck con las credenciales  
 ###4.- Crear index.html con SBT (sublime text) y subirlo a S3  
 ###5.- Crear un bucket y configurarlo como web  
