@@ -18,6 +18,13 @@ Entramos en nuestra cuenta y seleccionamos **Credenciales de Seguridad**
 
 ![](http://grabilla.com/06503-3c4399a5-c2d1-4905-883b-34b1b32a022f.png)  
 
+Seleccionamos **Continue to Security Credentials**  
+![](http://grabilla.com/06503-46e5cef5-57a8-40cb-bac4-c9787167d65c.png)  
+
+Y ahora **Access keys**  
+
+![](http://grabilla.com/06503-4ce6f083-6cb1-4157-b2f3-8372ea970b2c.png)
+
 ###3.- Conectar Cyberduck con las credenciales  
 ###4.- Crear index.html con SBT (sublime text) y subirlo a S3  
 ###5.- Crear un bucket y configurarlo como web  
