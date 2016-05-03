@@ -30,6 +30,10 @@ Copiamos la **Access Key ID** y la **Secret Access Key** y las guardamos en un s
 ![](http://grabilla.com/06503-24cc7c99-41e2-4ed0-8581-1c1f0de3c065.png)
 
 ###3.- Conectar Cyberduck con las credenciales  
+
+Abrimos Cyberduck y seleccionamos **Nueva Conexión**  
+
+![](http://grabilla.com/06503-8714a04d-3262-463f-8467-3e7624f0ff27.png)
 ###4.- Crear index.html con SBT (sublime text) y subirlo a S3  
 ###5.- Crear un bucket y configurarlo como web  
 ###6.- Previsualizar nuestra mini-web.
