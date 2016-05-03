@@ -75,6 +75,13 @@ Seleccionamos:
 
 ![](http://grabilla.com/06503-bc0ca59f-5449-4362-8047-ee2a6bf29916.png)  
 
-![](http://grabilla.com/06503-a986acf0-5fa7-4f21-9fa4-1e5bbeb9ac6b.png)
+![](http://grabilla.com/06503-a986acf0-5fa7-4f21-9fa4-1e5bbeb9ac6b.png)  
 
-###6.- Previsualizar nuestra mini-web.
+De este modo hemos configurado nuestro bucket como web.  
+
+
+###6.- Previsualizar nuestra mini-web.  
+
+Para previsualizarlo hemos de ir al bucket y click en la lupa de su izquierda  
+
+![](http://grabilla.com/06503-6524116c-bc02-426f-9ae5-f7ebfa9e6352.png)
