@@ -73,6 +73,8 @@ Seleccionamos:
 
 ![](http://grabilla.com/06503-0d1d895e-97db-40cc-8761-06a6760ffb24.png)
 
-![](http://grabilla.com/06503-bc0ca59f-5449-4362-8047-ee2a6bf29916.png)
+![](http://grabilla.com/06503-bc0ca59f-5449-4362-8047-ee2a6bf29916.png)  
+
+![](http://grabilla.com/06503-a986acf0-5fa7-4f21-9fa4-1e5bbeb9ac6b.png)
 
 ###6.- Previsualizar nuestra mini-web.
